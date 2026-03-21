@@ -1,0 +1,10 @@
+{
+  "publicProfiles": [
+    "codolio",
+    "admin"
+  ],
+  "expectedSections": [
+    "stats",
+    "platforms"
+  ]
+}
