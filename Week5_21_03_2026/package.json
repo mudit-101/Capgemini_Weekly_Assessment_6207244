@@ -1,14 +1,14 @@
 {
-  "name": "week5_21_03_2026",
+  "name": "codolio-playwright-framework",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "description": "Playwright POM framework for Codolio website",
+  "scripts": {
+    "test":        "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report",
+    "test:debug":  "npx playwright test --debug"
+  },
   "devDependencies": {
-    "@playwright/test": "^1.58.2",
-    "@types/node": "^25.5.0"
+    "@playwright/test": "^1.42.0"
   }
 }

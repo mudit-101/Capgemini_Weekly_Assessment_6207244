@@ -1,0 +1,45 @@
+{
+	"id": "01db740b-33fd-49ac-8d64-7a2b8eb73777",
+	"values": [
+		{
+			"key": "BASE_URL",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "ShopperId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "Product_Id",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "itemId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "addressId",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"name": "Ecommerce_Shopperstack Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2026-03-28T08:10:21.228Z",
+	"_postman_exported_using": "Postman/12.3.6"
+}
