@@ -1,0 +1,16 @@
+{
+    "baseURL": "https://restful-booker.herokuapp.com",
+    "username": "admin",
+    "password": "password123",
+    "firstname": "Mudit",
+    "lastname": "Goyal",
+    "totalprice": 111,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2018-01-01",
+        "checkout": "2019-01-01"
+    },
+    "additionalneeds": "Breakfast",
+    "partialFirstname": "Mudit",
+    "partialLastname": "Goyal"
+}
